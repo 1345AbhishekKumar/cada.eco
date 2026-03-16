@@ -1,0 +1,8 @@
+{
+  "name": "EcoTrack - AI Cleanup Platform",
+  "description": "A national-scale Environment & Garbage Tracking platform coordinating cleanups with AI-assisted detection and routing.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
